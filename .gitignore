@@ -1,0 +1,15 @@
+gmon.out
+*.o
+Q1/Q1
+Q2/q2Deque
+Q2/q2List
+Q2/Matrix
+Q2/Vector_List
+Q3/Vector_List
+Q4/q4_Vector_List
+Q6/q6_reactor_Vector_List
+Q7/q7_Vector_List
+Q9/q9_Vector_List
+Q10/q10_Vector_List
+cmake-build-*/
+.idea/
